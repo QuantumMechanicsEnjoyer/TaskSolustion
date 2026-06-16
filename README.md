@@ -1,4 +1,4 @@
-In this repository you will find my solutions to generated tasks using ChatGPT. The tasks cover a variety of topics and are designed to test and improve problem-solving skills, coding abilities, and logical reasoning. 
+In this repository you will find my solutions to generated tasks. The tasks cover a variety of topics and are designed to test and improve problem-solving skills, coding abilities, and logical reasoning. 
 
 # PROMNT SCHEME [PL]
 ```
